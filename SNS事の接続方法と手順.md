@@ -1,5 +1,5 @@
 ### X
-推奨方法：ayrshare経由での接続
+推奨方法：ayrshare経由での接続　※投稿した場合、名前のところ「Sent with Free Plan」と出るのがデメリット
 
 
 その他の方法
