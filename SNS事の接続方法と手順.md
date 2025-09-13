@@ -1,5 +1,7 @@
 ### X
-推奨方法：ayrshare経由での接続　※投稿した場合、名前のところ「Sent with Free Plan」と出るのがデメリット
+推奨設定 : Buffer 画像投稿は1枚のみ
+その他方法：ayrshare経由での接続　
+ ※画像投稿は1枚のみ、投稿した場合、名前のところ「Sent with Free Plan」と出るのがデメリット
 
 
 その他の方法
