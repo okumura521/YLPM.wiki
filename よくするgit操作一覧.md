@@ -53,3 +53,7 @@ git checkout main
 git cherry-pick abc123
 👉 これで、Cの変更だけが D に追加される
 複数コミットある場合は、cherry-pick を複数回行うか、範囲指定も可能。
+
+サーバー側
+
+git pull origin main
